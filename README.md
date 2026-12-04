@@ -39,11 +39,11 @@ I occasionally touch React, Vue or other SPAs, usually while migrating away from
 
 ### 👷 What I’m currently working on
 
-- [zweiundeins/lith](https://github.com/zweiundeins/lith): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps. (1 day ago)
-- [zweiundeins/starbase](https://github.com/zweiundeins/starbase): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS. (1 day ago)
-- [mbolli/nfsen-ng](https://github.com/mbolli/nfsen-ng): Responsive NetFlow visualizer built on top of nfdump tools. (4 days ago)
-- [zweiundeins/cashctrl-mcp](https://github.com/zweiundeins/cashctrl-mcp): MCP server for the CashCtrl accounting API: 18 read tools over 376 endpoints, plus four write tools behind an explicit write mode. Deno or Node. (1 week ago)
-- [zweiundeins/cashctrl-go-sdk](https://github.com/zweiundeins/cashctrl-go-sdk): Go client for the CashCtrl API, generated from the cashctrl-ts-sdk spec (1 week ago)
+- [zweiundeins/lith-coedit](https://github.com/zweiundeins/lith-coedit): Co-editing for lith apps: ProseMirror documents committed through lith&#39;s writer, with carets, comments and a shared editor protocol. (3 days ago)
+- [zweiundeins/starbase](https://github.com/zweiundeins/starbase): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS. (3 days ago)
+- [zweiundeins/tickit](https://github.com/zweiundeins/tickit): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing. (3 days ago)
+- [zweiundeins/lith](https://github.com/zweiundeins/lith): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps. (4 days ago)
+- [mbolli/nfsen-ng](https://github.com/mbolli/nfsen-ng): Responsive NetFlow visualizer built on top of nfdump tools. (1 week ago)
 
 ### 🌱 Recent projects
 
@@ -55,15 +55,15 @@ I occasionally touch React, Vue or other SPAs, usually while migrating away from
 
 ### 🔭 Recent releases I’ve contributed to
 
-- [zweiundeins/lith](https://github.com/zweiundeins/lith) ([v0.5.12](https://github.com/zweiundeins/lith/releases/tag/v0.5.12), 1 day ago): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps.
-- [zweiundeins/tickit](https://github.com/zweiundeins/tickit) ([v0.5.1](https://github.com/zweiundeins/tickit/releases/tag/v0.5.1), 1 week ago): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing.
-- [zweiundeins/starbase](https://github.com/zweiundeins/starbase) ([v0.11.2](https://github.com/zweiundeins/starbase/releases/tag/v0.11.2), 1 week ago): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS.
-- [mbolli/php-via](https://github.com/mbolli/php-via) ([v0.14.3](https://github.com/mbolli/php-via/releases/tag/v0.14.3), 1 week ago): Real-time engine for building reactive web applications in PHP with Swoole.
+- [zweiundeins/tickit](https://github.com/zweiundeins/tickit) ([v0.6.0](https://github.com/zweiundeins/tickit/releases/tag/v0.6.0), 3 days ago): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing.
+- [zweiundeins/starbase](https://github.com/zweiundeins/starbase) ([v0.12.0](https://github.com/zweiundeins/starbase/releases/tag/v0.12.0), 3 days ago): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS.
+- [zweiundeins/lith](https://github.com/zweiundeins/lith) ([v0.5.12](https://github.com/zweiundeins/lith/releases/tag/v0.5.12), 4 days ago): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps.
+- [mbolli/php-via](https://github.com/mbolli/php-via) ([v0.14.3](https://github.com/mbolli/php-via/releases/tag/v0.14.3), 2 weeks ago): Real-time engine for building reactive web applications in PHP with Swoole.
 - [mbolli/ha-bkw](https://github.com/mbolli/ha-bkw) ([v0.3.2](https://github.com/mbolli/ha-bkw/releases/tag/v0.3.2), 1 month ago): Home Assistant integration that imports BKW smart meter consumption and cost into long-term statistics
 
 ### 🔨 Recent pull requests
 
-- [Detect query errors in PDO prepared statements on execute()](https://github.com/staabm/phpstan-dba/pull/835) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (1 day ago)
+- [Detect query errors in PDO prepared statements on execute()](https://github.com/staabm/phpstan-dba/pull/835) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (4 days ago)
 - [Build multi-line data with one str_replace() instead of a getDataLine() call per line](https://github.com/starfederation/datastar-php/pull/6) on [starfederation/datastar-php](https://github.com/starfederation/datastar-php) (1 month ago)
 - [Add sb-inline-edit: rename in place, saved and checked by the server (from PD rockets)](https://github.com/zweiundeins/starbase/pull/51) on [zweiundeins/starbase](https://github.com/zweiundeins/starbase) (1 month ago)
 - [Add sb-bento-workspace: dashboard tiles to move and resize on two grids (from PD rockets)](https://github.com/zweiundeins/starbase/pull/50) on [zweiundeins/starbase](https://github.com/zweiundeins/starbase) (1 month ago)
@@ -81,4 +81,4 @@ I occasionally touch React, Vue or other SPAs, usually while migrating away from
 - [RaemondBW/OpenTrailPaper](https://github.com/RaemondBW/OpenTrailPaper): Opensource Eink bike computer (2 months ago)
 - [stariodev/stario](https://github.com/stariodev/stario): Craft realtime hypermedia apps that are a joy to write and ship. A small asyncio Python framework with its own compiled HTTP server, SSE streams, and Datastar built in. Not ASGI. (4 months ago)
 - [starfederation/ron](https://github.com/starfederation/ron): Readable Object Notation  (5 months ago)
-- [pmbanugo/tina](https://github.com/pmbanugo/tina): A shared-nothing, thread-per-core concurrency framework. Designed for massive concurrency because There Is No Alternative (TINA) (6 months ago)
+- [pmbanugo/tina](https://github.com/pmbanugo/tina): A shared-nothing, thread-per-core concurrency framework. Designed for massive concurrency because There Is No Alternative (TINA) (7 months ago)
