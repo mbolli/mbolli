@@ -39,11 +39,11 @@ I occasionally touch React, Vue or other SPAs, usually while migrating away from
 
 ### 👷 What I’m currently working on
 
-- [zweiundeins/starbase](https://github.com/zweiundeins/starbase): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS. (1 day ago)
+- [zweiundeins/kanban](https://github.com/zweiundeins/kanban): Collaborative Kanban board: one Go binary, SQLite, Datastar. Measured against PLANKA, with every script and all raw data. (1 day ago)
 - [zweiundeins/tickit](https://github.com/zweiundeins/tickit): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing. (1 day ago)
-- [mbolli/nfsen-ng](https://github.com/mbolli/nfsen-ng): Responsive NetFlow visualizer built on top of nfdump tools. (1 day ago)
-- [mbolli/php-via](https://github.com/mbolli/php-via): Real-time engine for building reactive web applications in PHP with Swoole. (6 days ago)
-- [zweiundeins/cashctrl-go-sdk](https://github.com/zweiundeins/cashctrl-go-sdk): Go client for the CashCtrl API, generated from the cashctrl-ts-sdk spec (1 week ago)
+- [zweiundeins/starbase](https://github.com/zweiundeins/starbase): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS. (1 day ago)
+- [zweiundeins/lith](https://github.com/zweiundeins/lith): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps. (1 day ago)
+- [mbolli/claude-code-dev-container](https://github.com/mbolli/claude-code-dev-container): Self-hosted dev container running Claude Code over SSH, reachable from VS Code Remote-SSH and the Claude mobile app (1 day ago)
 
 ### 🌱 Recent projects
 
@@ -55,10 +55,10 @@ I occasionally touch React, Vue or other SPAs, usually while migrating away from
 
 ### 🔭 Recent releases I’ve contributed to
 
-- [zweiundeins/tickit](https://github.com/zweiundeins/tickit) ([v0.6.2](https://github.com/zweiundeins/tickit/releases/tag/v0.6.2), 1 day ago): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing.
-- [zweiundeins/starbase](https://github.com/zweiundeins/starbase) ([v0.13.0](https://github.com/zweiundeins/starbase/releases/tag/v0.13.0), 1 day ago): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS.
-- [mbolli/php-via](https://github.com/mbolli/php-via) ([v0.14.4](https://github.com/mbolli/php-via/releases/tag/v0.14.4), 6 days ago): Real-time engine for building reactive web applications in PHP with Swoole.
-- [zweiundeins/lith](https://github.com/zweiundeins/lith) ([v0.5.12](https://github.com/zweiundeins/lith/releases/tag/v0.5.12), 2 weeks ago): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps.
+- [zweiundeins/tickit](https://github.com/zweiundeins/tickit) ([v0.7.0](https://github.com/zweiundeins/tickit/releases/tag/v0.7.0), 1 day ago): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing.
+- [zweiundeins/lith](https://github.com/zweiundeins/lith) ([v0.5.13](https://github.com/zweiundeins/lith/releases/tag/v0.5.13), 1 day ago): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps.
+- [zweiundeins/starbase](https://github.com/zweiundeins/starbase) ([v0.13.0](https://github.com/zweiundeins/starbase/releases/tag/v0.13.0), 4 days ago): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS.
+- [mbolli/php-via](https://github.com/mbolli/php-via) ([v0.14.4](https://github.com/mbolli/php-via/releases/tag/v0.14.4), 1 week ago): Real-time engine for building reactive web applications in PHP with Swoole.
 - [mbolli/ha-bkw](https://github.com/mbolli/ha-bkw) ([v0.3.2](https://github.com/mbolli/ha-bkw/releases/tag/v0.3.2), 1 month ago): Home Assistant integration that imports BKW smart meter consumption and cost into long-term statistics
 
 ### 🔨 Recent pull requests
@@ -79,6 +79,6 @@ I occasionally touch React, Vue or other SPAs, usually while migrating away from
 
 - [cyon/cyon-plugin](https://github.com/cyon/cyon-plugin): The cyon plugin for Claude Code and Codex: skills and the connection to the cyon MCP server (2 months ago)
 - [RaemondBW/OpenTrailPaper](https://github.com/RaemondBW/OpenTrailPaper): Opensource Eink bike computer (3 months ago)
-- [stariodev/stario](https://github.com/stariodev/stario): Craft realtime hypermedia apps that are a joy to write and ship. A small asyncio Python framework with its own compiled HTTP server, SSE streams, and Datastar built in. Not ASGI. (4 months ago)
+- [stariodev/stario](https://github.com/stariodev/stario): Craft realtime hypermedia apps that are a joy to write and ship. A small asyncio Python framework with its own compiled HTTP server, SSE streams, and Datastar built in. Not ASGI. (5 months ago)
 - [starfederation/ron](https://github.com/starfederation/ron): Readable Object Notation  (6 months ago)
 - [pmbanugo/tina](https://github.com/pmbanugo/tina): A shared-nothing, thread-per-core concurrency framework. Designed for massive concurrency because There Is No Alternative (TINA) (7 months ago)
