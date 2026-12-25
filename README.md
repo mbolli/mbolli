@@ -39,11 +39,11 @@ I occasionally touch React, Vue or other SPAs, usually while migrating away from
 
 ### 👷 What I’m currently working on
 
-- [zweiundeins/lith](https://github.com/zweiundeins/lith): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps. (1 day ago)
+- [mbolli/php-via](https://github.com/mbolli/php-via): Real-time engine for building reactive web applications in PHP with Swoole. (2 days ago)
+- [zweiundeins/tickit](https://github.com/zweiundeins/tickit): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing. (2 days ago)
+- [zweiundeins/kanban](https://github.com/zweiundeins/kanban): Collaborative Kanban board: one Go binary, SQLite, Datastar. Measured against PLANKA, with every script and all raw data. (3 days ago)
 - [zweiundeins/starbase](https://github.com/zweiundeins/starbase): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS. (3 days ago)
-- [zweiundeins/tickit](https://github.com/zweiundeins/tickit): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing. (3 days ago)
-- [zweiundeins/kanban](https://github.com/zweiundeins/kanban): Collaborative Kanban board: one Go binary, SQLite, Datastar. Measured against PLANKA, with every script and all raw data. (4 days ago)
-- [mbolli/claude-code-dev-container](https://github.com/mbolli/claude-code-dev-container): Self-hosted dev container running Claude Code over SSH, reachable from VS Code Remote-SSH and the Claude mobile app (4 days ago)
+- [mbolli/nfsen-ng](https://github.com/mbolli/nfsen-ng): Responsive NetFlow visualizer built on top of nfdump tools. (3 days ago)
 
 ### 🌱 Recent projects
 
@@ -55,15 +55,15 @@ I occasionally touch React, Vue or other SPAs, usually while migrating away from
 
 ### 🔭 Recent releases I’ve contributed to
 
-- [zweiundeins/lith](https://github.com/zweiundeins/lith) ([v0.5.14](https://github.com/zweiundeins/lith/releases/tag/v0.5.14), 1 day ago): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps.
-- [zweiundeins/tickit](https://github.com/zweiundeins/tickit) ([v0.8.0](https://github.com/zweiundeins/tickit/releases/tag/v0.8.0), 3 days ago): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing.
+- [zweiundeins/tickit](https://github.com/zweiundeins/tickit) ([v0.9.2](https://github.com/zweiundeins/tickit/releases/tag/v0.9.2), 2 days ago): An issue tracker and a wiki that several people use at once, live: the public demo of lith. Go, templ, SQLite, Datastar, event sourcing, ProseMirror co-editing.
+- [zweiundeins/lith](https://github.com/zweiundeins/lith) ([v0.6.0](https://github.com/zweiundeins/lith/releases/tag/v0.6.0), 3 days ago): lith: Linear writes, Immediate mode, Ticks, Hypermedia. A Go runtime for SQLite and Datastar apps.
+- [mbolli/php-via](https://github.com/mbolli/php-via) ([v0.15.0](https://github.com/mbolli/php-via/releases/tag/v0.15.0), 3 days ago): Real-time engine for building reactive web applications in PHP with Swoole.
 - [zweiundeins/starbase](https://github.com/zweiundeins/starbase) ([v0.13.0](https://github.com/zweiundeins/starbase/releases/tag/v0.13.0), 1 week ago): Community Components for Rocket: a gallery of Datastar Rocket web components. Go, templ, SQLite, CQRS.
-- [mbolli/php-via](https://github.com/mbolli/php-via) ([v0.14.4](https://github.com/mbolli/php-via/releases/tag/v0.14.4), 1 week ago): Real-time engine for building reactive web applications in PHP with Swoole.
 - [mbolli/ha-bkw](https://github.com/mbolli/ha-bkw) ([v0.3.2](https://github.com/mbolli/ha-bkw/releases/tag/v0.3.2), 1 month ago): Home Assistant integration that imports BKW smart meter consumption and cost into long-term statistics
 
 ### 🔨 Recent pull requests
 
-- [Add sb-upload](https://github.com/zweiundeins/starbase/pull/67) on [zweiundeins/starbase](https://github.com/zweiundeins/starbase) (1 day ago)
+- [Add sb-upload](https://github.com/zweiundeins/starbase/pull/67) on [zweiundeins/starbase](https://github.com/zweiundeins/starbase) (4 days ago)
 - [Detect query errors in PDO prepared statements on execute()](https://github.com/staabm/phpstan-dba/pull/835) on [staabm/phpstan-dba](https://github.com/staabm/phpstan-dba) (3 weeks ago)
 - [Build multi-line data with one str_replace() instead of a getDataLine() call per line](https://github.com/starfederation/datastar-php/pull/6) on [starfederation/datastar-php](https://github.com/starfederation/datastar-php) (2 months ago)
 - [Add sb-inline-edit: rename in place, saved and checked by the server (from PD rockets)](https://github.com/zweiundeins/starbase/pull/51) on [zweiundeins/starbase](https://github.com/zweiundeins/starbase) (2 months ago)
